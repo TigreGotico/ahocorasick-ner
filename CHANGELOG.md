@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.2a5](https://github.com/TigreGotico/ahocorasick-ner/tree/0.3.2a5) (2026-11-28)
+
+[Full Changelog](https://github.com/TigreGotico/ahocorasick-ner/compare/0.3.2a4...0.3.2a5)
+
+**Merged pull requests:**
+
+- ci: add the informational docs standard check [\#28](https://github.com/TigreGotico/ahocorasick-ner/pull/28) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.3.2a4](https://github.com/TigreGotico/ahocorasick-ner/tree/0.3.2a4) (2026-09-27)
 
 [Full Changelog](https://github.com/TigreGotico/ahocorasick-ner/compare/0.3.2a3...0.3.2a4)
