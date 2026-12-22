@@ -28,3 +28,4 @@ uv pip install --prerelease=allow -e ".[test,opm]"
 - Do not edit `ahocorasick_ner/version.py` or `CHANGELOG.md`.
 - The three backends have the same API. Change them together.
 - Each `python` block in the docs that a `text` block follows is run by the `verify` command of its page.
+  The command of `docs/datasets.md` downloads data, so it needs network access and the `datasets` extra.
