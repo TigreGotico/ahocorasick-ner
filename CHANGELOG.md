@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.2a6](https://github.com/TigreGotico/ahocorasick-ner/tree/0.3.2a6) (2026-12-22)
+
+[Full Changelog](https://github.com/TigreGotico/ahocorasick-ner/compare/0.3.2a5...0.3.2a6)
+
+**Merged pull requests:**
+
+- ci: publish the stable release through the shared workflow, no setup.py [\#26](https://github.com/TigreGotico/ahocorasick-ner/pull/26) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.3.2a5](https://github.com/TigreGotico/ahocorasick-ner/tree/0.3.2a5) (2026-11-28)
 
 [Full Changelog](https://github.com/TigreGotico/ahocorasick-ner/compare/0.3.2a4...0.3.2a5)
