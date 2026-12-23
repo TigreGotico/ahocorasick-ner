@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.2a7](https://github.com/TigreGotico/ahocorasick-ner/tree/0.3.2a7) (2026-12-23)
+
+[Full Changelog](https://github.com/TigreGotico/ahocorasick-ner/compare/0.3.2a6...0.3.2a7)
+
+**Merged pull requests:**
+
+- docs: README, docs index, navigation and agent hints [\#30](https://github.com/TigreGotico/ahocorasick-ner/pull/30) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.3.2a6](https://github.com/TigreGotico/ahocorasick-ner/tree/0.3.2a6) (2026-12-22)
 
 [Full Changelog](https://github.com/TigreGotico/ahocorasick-ner/compare/0.3.2a5...0.3.2a6)
